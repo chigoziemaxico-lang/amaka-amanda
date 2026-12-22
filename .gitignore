@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.next/
+*.log
+.DS_Store
+migrate_amaka_amanda.sh
